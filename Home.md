@@ -1,1 +1,1 @@
-Welcome to the raspberry_pi_media_controller wiki!
+- [99 🍓リリース手順](https://github.com/Kiyonori/raspberry_pi_media_controller/wiki/99-%F0%9F%8D%93%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%89%8B%E9%A0%86)
